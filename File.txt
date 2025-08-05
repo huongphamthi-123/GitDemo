@@ -1,0 +1,18 @@
+- correct business
+- security
+- performance
+- easy to read (human can understand, not only computer can understand)
+- lưu scope link ( code độc lập)
+
+
++ Tâm: làm hết mình, you "know" it works, not you "think" it works. Proud to release, have done your best
+
+Code smell: tín hiệu sai (bad practise)
++ duplicated code ==> hard to maintain, inconsistent function.
++ big class/super class ==> hard to read, unable to reuse (split small ==> resue) (>1000 rows)
++ Long method ==> good: 1 -1,5 màn hình.
++ undescriptivwe name: 
++ Useless comment: (comment when complexity, workaround reason)
+
+
+
